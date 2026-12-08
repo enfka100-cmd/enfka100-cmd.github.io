@@ -54,12 +54,20 @@ footer{margin-top:28px;padding-top:14px;border-top:1px solid #d3dadc;font-size:1
 <li>놓았는지 헷갈리거나 주사가 새서 털에 묻었으면 <b>다시 놓지 말고</b>, 다음 시간에 원래 용량을 놓아요.</li>
 <li>용량은 <b>집에서 바꾸지 않아요.</b> 바꾸는 건 다음 진료 때 수의사가 정해요.</li></ol></div>
 
+<div class="card"><h2>앞으로의 진료 순서</h2>
+<p style="margin:0 0 8px">당뇨는 몇 번의 진료로 우리 아이에게 맞는 용량을 찾아가는 병이에요. 보통 이런 순서로 진행돼요.</p>
+<ol><li><b>1주 뒤</b> — 집에서 잘 적응했는지 확인</li>
+<li><b>2주 뒤</b> — 혈당 곡선 검사와 기록표로 용량 조절</li>
+<li><b>1개월 뒤</b> — 안정됐는지 확인</li>
+<li><b>그 뒤</b> — 정기 검진으로 관리</li></ol>
+<p class="note" style="margin:8px 0 0">정확한 날짜는 약봉투나 예약 문자대로 해요.</p></div>
+
 <div class="card g"><h2>● 집에서 지켜봐도 돼요</h2><ul>
 <li>주사 자리가 살짝 붉어요</li>
 <li>밥을 조금 남겼지만 기운은 평소 같아요</li>
 <li>구토를 한 번 했지만 그 뒤로 괜찮아요</li>
 <li>처음 며칠 물·소변 양이 들쭉날쭉해요</li></ul>
-<p class="note" style="margin:8px 0 0">→ 아래 기록표에 적어 두면 다음 진료 때 수의사가 확인해요.</p></div>
+<p class="note" style="margin:8px 0 0">→ 기록표에 적어 두었다가 다음 진료 때 오늘 진료한 수의사에게 보여 주세요.</p></div>
 
 <div class="card r"><h2>● 바로 병원에 오세요</h2><ul>
 <li><b>저혈당 신호</b>: 갑자기 힘이 없음, 비틀거림, 떨림, 멍함, 경련 → 아래 응급 대처</li>
@@ -88,7 +96,12 @@ footer{margin-top:28px;padding-top:14px;border-top:1px solid #d3dadc;font-size:1
 <details><summary>집을 비워요. 맡기는 분은요?</summary>
 <p>이 페이지 링크를 보내 주고, 약봉투와 기록표를 같이 맡겨요.</p></details>
 <details><summary>평생 맞아야 하나요?</summary>
-<p>강아지는 대부분 평생 맞아요. 고양이는 관리가 잘되면 인슐린을 끊는 경우도 있어요.</p></details>
+<p>아이마다 달라요. 우리 아이 경우는 재진 때 수의사가 설명해 드려요.</p></details>
+
+<div class="card" style="margin-top:22px"><h2>📝 다음 진료 때 물어볼 질문</h2>
+<p style="margin:0 0 8px">궁금한 게 생기면 여기에 적어 두고, 진료 때 이 화면을 보여 주세요. 이 휴대폰에만 저장돼요.</p>
+<textarea id="memo" rows="5" style="width:100%;border:1.5px solid #c9d3d5;border-radius:10px;padding:10px;font:inherit;font-size:16px" placeholder="예) 주사 시간을 30분 늦춰도 되나요?"></textarea>
+<p class="note" id="saved" style="margin:4px 0 0"></p></div>
 
 <div class="card r" id="emergency" style="margin-top:22px"><h2>🚨 저혈당 응급 대처</h2>
 <p style="margin:0 0 6px">갑자기 힘이 없음 · 비틀거림 · 떨림 · 멍함 · 경련</p><ol>
@@ -97,7 +110,7 @@ footer{margin-top:28px;padding-top:14px;border-top:1px solid #d3dadc;font-size:1
 <li>좋아진 것 같아도 <b>바로 병원에 오세요.</b> 다음 주사 용량은 병원에서 정해요.</li></ol></div>
 
 <div class="card"><h2>2주 기록표</h2>
-<p style="margin:0">밥·주사 시간·물 양·기운을 적어 다음 진료 때 보여 주세요. 빈칸이 있어도 괜찮아요. 종이에 적는 게 편하면 인쇄해서 냉장고에 붙여 두세요.</p>
+<p style="margin:0"><b>이 기록으로 수의사가 용량을 맞춰요.</b> 밥·주사 시간·물 양·기운을 적어 다음 진료 때 꼭 가져와 주세요. 빈칸이 있어도 괜찮아요.</p>
 <button class="btn" onclick="window.print()">기록표 인쇄하기</button></div>
 
 <footer>인슐린 용량·횟수·밥 양은 약봉투에 적힌 대로 해요.<br>바꿔야 할 것은 다음 진료 때 수의사가 정해요.<br><br>📌 휴대폰 홈 화면에 추가해 두면 급할 때 바로 열 수 있어요.</footer>
@@ -108,6 +121,11 @@ footer{margin-top:28px;padding-top:14px;border-top:1px solid #d3dadc;font-size:1
 <table><tr><th style="width:11%">날짜</th><th style="width:20%">밥 시간·먹은 양</th><th style="width:13%">주사 시간</th><th style="width:8%">단위</th><th style="width:14%">물·소변</th><th style="width:10%">기운</th><th>특이사항</th></tr>
 <script>for(let i=0;i<20;i++)document.write('<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>')</script>
 </table>
+<script>
+(function(){var m=document.getElementById('memo'),s=document.getElementById('saved'),k='dm-memo';
+try{m.value=localStorage.getItem(k)||''}catch(e){}
+m.addEventListener('input',function(){try{localStorage.setItem(k,m.value);s.textContent='저장됐어요'}catch(e){}});})();
+</script>
 <p style="font-size:9.5pt">하루 2번 맞으면 한 칸을 아침/저녁으로 나눠 적어요. 밥은 ‘다 / 반 / 조금 / 안 먹음’이면 충분해요.</p>
 </div>
 </body>
